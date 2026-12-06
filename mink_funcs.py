@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة mink لـ APL.
 
-مكتبة mink للغة APL.
+مكتبة mink — مكتبة mink للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية mink، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -17,6 +17,7 @@ MINK_FUNCS = {
     "مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_جاكوبيان": "mink.tasks.axis_align_task.AxisAlignTask.compute_jacobian",
     "مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_خطأ": "mink.tasks.axis_align_task.AxisAlignTask.compute_error",
     "مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_قب_ريسيدوال": "mink.tasks.axis_align_task.AxisAlignTask.compute_qp_residual",
+    "مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_قب_وبجيكتيف": "mink.tasks.axis_align_task.AxisAlignTask.compute_qp_objective",
     "مينك_تاسكس_بوستور_تاسك_بوستور_تاسك": "mink.tasks.posture_task.PostureTask",
     "مينك_تاسكس_بوستور_تاسك_بوستور_تاسك_ضبط_تارجيت": "mink.tasks.posture_task.PostureTask.set_target",
     "مينك_تاسكس_بوستور_تاسك_بوستور_تاسك_ضبط_تارجيت_فروم_كونفيجوراتيون": "mink.tasks.posture_task.PostureTask.set_target_from_configuration",
@@ -46,6 +47,7 @@ MINK_FUNCS = {
     "مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_جاكوبيان": "mink.tasks.relative_frame_task.RelativeFrameTask.compute_jacobian",
     "مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_خطأ": "mink.tasks.relative_frame_task.RelativeFrameTask.compute_error",
     "مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_قب_ريسيدوال": "mink.tasks.relative_frame_task.RelativeFrameTask.compute_qp_residual",
+    "مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_قب_وبجيكتيف": "mink.tasks.relative_frame_task.RelativeFrameTask.compute_qp_objective",
     "مينك_تاسكس_فرام_تاسك_فرام_تاسك": "mink.tasks.frame_task.FrameTask",
     "مينك_تاسكس_فرام_تاسك_فرام_تاسك_ضبط_بوسيتيون_كوست": "mink.tasks.frame_task.FrameTask.set_position_cost",
     "مينك_تاسكس_فرام_تاسك_فرام_تاسك_ضبط_تارجيت": "mink.tasks.frame_task.FrameTask.set_target",
@@ -54,6 +56,7 @@ MINK_FUNCS = {
     "مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_جاكوبيان": "mink.tasks.frame_task.FrameTask.compute_jacobian",
     "مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_خطأ": "mink.tasks.frame_task.FrameTask.compute_error",
     "مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_قب_ريسيدوال": "mink.tasks.frame_task.FrameTask.compute_qp_residual",
+    "مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_قب_وبجيكتيف": "mink.tasks.frame_task.FrameTask.compute_qp_objective",
     "مينك_تاسكس_كوم_تاسك_كوم_تاسك": "mink.tasks.com_task.ComTask",
     "مينك_تاسكس_كوم_تاسك_كوم_تاسك_ضبط_تارجيت": "mink.tasks.com_task.ComTask.set_target",
     "مينك_تاسكس_كوم_تاسك_كوم_تاسك_ضبط_تارجيت_فروم_كونفيجوراتيون": "mink.tasks.com_task.ComTask.set_target_from_configuration",
@@ -71,6 +74,7 @@ MINK_FUNCS = {
     "مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_جاكوبيان": "mink.tasks.look_at_task.LookAtTask.compute_jacobian",
     "مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_خطأ": "mink.tasks.look_at_task.LookAtTask.compute_error",
     "مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_قب_ريسيدوال": "mink.tasks.look_at_task.LookAtTask.compute_qp_residual",
+    "مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_قب_وبجيكتيف": "mink.tasks.look_at_task.LookAtTask.compute_qp_objective",
     "مينك_تاسكس_يكواليتي_كونسترينت_تاسك_يكواليتي_كونسترينت_تاسك": "mink.tasks.equality_constraint_task.EqualityConstraintTask",
     "مينك_تاسكس_يكواليتي_كونسترينت_تاسك_يكواليتي_كونسترينت_تاسك_ضبط_كوست": "mink.tasks.equality_constraint_task.EqualityConstraintTask.set_cost",
     "مينك_تاسكس_يكواليتي_كونسترينت_تاسك_يكواليتي_كونسترينت_تاسك_كومبوت_جاكوبيان": "mink.tasks.equality_constraint_task.EqualityConstraintTask.compute_jacobian",
@@ -216,7 +220,6 @@ MINK_FUNCS = {
     "مينك_يكسيبتيونس_ينفاليد_كونسترينت": "mink.exceptions.InvalidConstraint",
     "مينك_يكسيبتيونس_ينفاليد_كيفرام": "mink.exceptions.InvalidKeyframe",
     "مينك_يكسيبتيونس_ينفاليد_موكاب_بودي": "mink.exceptions.InvalidMocapBody",
-    "مينك_يلاستيك_يلاستيك": "mink.elastic.Elastic",
 }
 
 MINK_CONSTS = {
@@ -325,15 +328,14 @@ MINK_CONSTS = {
     "مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_سيميكولون": "mink.contrib.keyboard_teleop.keycodes.KEY_SEMICOLON",
     "مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_ونكنون": "mink.contrib.keyboard_teleop.keycodes.KEY_UNKNOWN",
     "مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_يسكاب": "mink.contrib.keyboard_teleop.keycodes.KEY_ESCAPE",
-    "مينك_كونفيجوراتيون_TYPE_تشيكينج": "mink.configuration.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['mink', 'mink.configuration', 'mink.constants', 'mink.contrib.keyboard_teleop.keycodes', 'mink.contrib.keyboard_teleop.teleop_mocap', 'mink.elastic', 'mink.exceptions', 'mink.lie.base', 'mink.lie.se3', 'mink.lie.so3', 'mink.lie.utils', 'mink.limits.collision_avoidance_limit', 'mink.limits.configuration_limit', 'mink.limits.free_joint_velocity_limit', 'mink.limits.limit', 'mink.limits.velocity_limit', 'mink.solve_ik', 'mink.tasks.axis_align_task', 'mink.tasks.com_task', 'mink.tasks.damping_task', 'mink.tasks.dof_freezing_task', 'mink.tasks.equality_constraint_task', 'mink.tasks.frame_task', 'mink.tasks.kinetic_energy_regularization_task', 'mink.tasks.look_at_task', 'mink.tasks.posture_task', 'mink.tasks.relative_frame_task', 'mink.tasks.task', 'mink.utils']
+IMPORT_MODULES = ['mink', 'mink.configuration', 'mink.constants', 'mink.contrib.keyboard_teleop.keycodes', 'mink.contrib.keyboard_teleop.teleop_mocap', 'mink.exceptions', 'mink.lie.base', 'mink.lie.se3', 'mink.lie.so3', 'mink.lie.utils', 'mink.limits.collision_avoidance_limit', 'mink.limits.configuration_limit', 'mink.limits.free_joint_velocity_limit', 'mink.limits.limit', 'mink.limits.velocity_limit', 'mink.solve_ik', 'mink.tasks.axis_align_task', 'mink.tasks.com_task', 'mink.tasks.damping_task', 'mink.tasks.dof_freezing_task', 'mink.tasks.equality_constraint_task', 'mink.tasks.frame_task', 'mink.tasks.kinetic_energy_regularization_task', 'mink.tasks.look_at_task', 'mink.tasks.posture_task', 'mink.tasks.relative_frame_task', 'mink.tasks.task', 'mink.utils']
 IMPORT_CHECK = r"(?<![\w.])(?:mink)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 MINK_HELP = [
-    "# mink - مكتبة mink للغة APL",
+    "# mink - مكتبة mink — مكتبة mink للغة APL للغة APL",
 ]
 
 _MINK_TOKEN = re.compile(
