@@ -24,7 +24,7 @@ pip install mink
 
 ## الكلمات اللي بتضيفها
 
-**314 عنصراً عربياً** (الدوال: 208، الثوابت: 106).
+**316 عنصراً عربياً** (الدوال: 211، الثوابت: 105).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -36,6 +36,7 @@ pip install mink
 | `مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_جاكوبيان` | `mink.tasks.axis_align_task.AxisAlignTask.compute_jacobian` | دالة |
 | `مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_خطأ` | `mink.tasks.axis_align_task.AxisAlignTask.compute_error` | دالة |
 | `مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_قب_ريسيدوال` | `mink.tasks.axis_align_task.AxisAlignTask.compute_qp_residual` | دالة |
+| `مينك_تاسكس_اكسيس_اليجن_تاسك_اكسيس_اليجن_تاسك_كومبوت_قب_وبجيكتيف` | `mink.tasks.axis_align_task.AxisAlignTask.compute_qp_objective` | دالة |
 | `مينك_تاسكس_بوستور_تاسك_بوستور_تاسك` | `mink.tasks.posture_task.PostureTask` | دالة |
 | `مينك_تاسكس_بوستور_تاسك_بوستور_تاسك_ضبط_تارجيت` | `mink.tasks.posture_task.PostureTask.set_target` | دالة |
 | `مينك_تاسكس_بوستور_تاسك_بوستور_تاسك_ضبط_تارجيت_فروم_كونفيجوراتيون` | `mink.tasks.posture_task.PostureTask.set_target_from_configuration` | دالة |
@@ -65,6 +66,7 @@ pip install mink
 | `مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_جاكوبيان` | `mink.tasks.relative_frame_task.RelativeFrameTask.compute_jacobian` | دالة |
 | `مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_خطأ` | `mink.tasks.relative_frame_task.RelativeFrameTask.compute_error` | دالة |
 | `مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_قب_ريسيدوال` | `mink.tasks.relative_frame_task.RelativeFrameTask.compute_qp_residual` | دالة |
+| `مينك_تاسكس_ريلاتيف_فرام_تاسك_ريلاتيف_فرام_تاسك_كومبوت_قب_وبجيكتيف` | `mink.tasks.relative_frame_task.RelativeFrameTask.compute_qp_objective` | دالة |
 | `مينك_تاسكس_فرام_تاسك_فرام_تاسك` | `mink.tasks.frame_task.FrameTask` | دالة |
 | `مينك_تاسكس_فرام_تاسك_فرام_تاسك_ضبط_بوسيتيون_كوست` | `mink.tasks.frame_task.FrameTask.set_position_cost` | دالة |
 | `مينك_تاسكس_فرام_تاسك_فرام_تاسك_ضبط_تارجيت` | `mink.tasks.frame_task.FrameTask.set_target` | دالة |
@@ -73,6 +75,7 @@ pip install mink
 | `مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_جاكوبيان` | `mink.tasks.frame_task.FrameTask.compute_jacobian` | دالة |
 | `مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_خطأ` | `mink.tasks.frame_task.FrameTask.compute_error` | دالة |
 | `مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_قب_ريسيدوال` | `mink.tasks.frame_task.FrameTask.compute_qp_residual` | دالة |
+| `مينك_تاسكس_فرام_تاسك_فرام_تاسك_كومبوت_قب_وبجيكتيف` | `mink.tasks.frame_task.FrameTask.compute_qp_objective` | دالة |
 | `مينك_تاسكس_كوم_تاسك_كوم_تاسك` | `mink.tasks.com_task.ComTask` | دالة |
 | `مينك_تاسكس_كوم_تاسك_كوم_تاسك_ضبط_تارجيت` | `mink.tasks.com_task.ComTask.set_target` | دالة |
 | `مينك_تاسكس_كوم_تاسك_كوم_تاسك_ضبط_تارجيت_فروم_كونفيجوراتيون` | `mink.tasks.com_task.ComTask.set_target_from_configuration` | دالة |
@@ -90,6 +93,7 @@ pip install mink
 | `مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_جاكوبيان` | `mink.tasks.look_at_task.LookAtTask.compute_jacobian` | دالة |
 | `مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_خطأ` | `mink.tasks.look_at_task.LookAtTask.compute_error` | دالة |
 | `مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_قب_ريسيدوال` | `mink.tasks.look_at_task.LookAtTask.compute_qp_residual` | دالة |
+| `مينك_تاسكس_لوك_عند_تاسك_لوك_عند_تاسك_كومبوت_قب_وبجيكتيف` | `mink.tasks.look_at_task.LookAtTask.compute_qp_objective` | دالة |
 | `مينك_تاسكس_يكواليتي_كونسترينت_تاسك_يكواليتي_كونسترينت_تاسك` | `mink.tasks.equality_constraint_task.EqualityConstraintTask` | دالة |
 | `مينك_تاسكس_يكواليتي_كونسترينت_تاسك_يكواليتي_كونسترينت_تاسك_ضبط_كوست` | `mink.tasks.equality_constraint_task.EqualityConstraintTask.set_cost` | دالة |
 | `مينك_تاسكس_يكواليتي_كونسترينت_تاسك_يكواليتي_كونسترينت_تاسك_كومبوت_جاكوبيان` | `mink.tasks.equality_constraint_task.EqualityConstraintTask.compute_jacobian` | دالة |
@@ -235,7 +239,6 @@ pip install mink
 | `مينك_يكسيبتيونس_ينفاليد_كونسترينت` | `mink.exceptions.InvalidConstraint` | دالة |
 | `مينك_يكسيبتيونس_ينفاليد_كيفرام` | `mink.exceptions.InvalidKeyframe` | دالة |
 | `مينك_يكسيبتيونس_ينفاليد_موكاب_بودي` | `mink.exceptions.InvalidMocapBody` | دالة |
-| `مينك_يلاستيك_يلاستيك` | `mink.elastic.Elastic` | دالة |
 | `مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_0` | `mink.contrib.keyboard_teleop.keycodes.KEY_0` | ثابت |
 | `مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_1` | `mink.contrib.keyboard_teleop.keycodes.KEY_1` | ثابت |
 | `مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_2` | `mink.contrib.keyboard_teleop.keycodes.KEY_2` | ثابت |
@@ -341,4 +344,3 @@ pip install mink
 | `مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_سيميكولون` | `mink.contrib.keyboard_teleop.keycodes.KEY_SEMICOLON` | ثابت |
 | `مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_ونكنون` | `mink.contrib.keyboard_teleop.keycodes.KEY_UNKNOWN` | ثابت |
 | `مينك_كونتريب_كيبورد_تيليوب_كيكوديس_KEY_يسكاب` | `mink.contrib.keyboard_teleop.keycodes.KEY_ESCAPE` | ثابت |
-| `مينك_كونفيجوراتيون_TYPE_تشيكينج` | `mink.configuration.TYPE_CHECKING` | ثابت |
