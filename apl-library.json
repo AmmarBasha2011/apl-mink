@@ -3,7 +3,7 @@
  "package": "mink",
  "version": "1.0.0",
  "title": "مكتبة mink للغة APL",
- "description": "مكتبة mink للغة APL. كلمات عربية للغة APL تلف حزمة mink.",
+ "description": "حساب الحركة العكسية للروبوتات بأسماء عربية: مهام محاذاة المحاور وأهدافها.",
  "entry": "mink_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
